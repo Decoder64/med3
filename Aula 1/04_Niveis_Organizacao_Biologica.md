@@ -41,7 +41,7 @@ fontes:
 
 - O nível **molecular** depende dos [[03_Biomoleculas_Metabolismo_Homeostase#Bioelementos primários|bioelementos primários]].
 - O nível **celular** é onde aparecem as [[02_Conceito_Vida_Teoria_Celular#Os três postulados da teoria celular|propriedades da vida]].
-- O nível **subcelular** será detalhado em [[05_Procarioto_vs_Eucarioto#Células eucarióticas|eucariotos]].
+- O nível **subcelular** será detalhado em [[05_Procarioto_vs_Eucarioto#Células eucarióticas|eucariotos]].[eucariotos](05_Procarioto_vs_Eucarioto#Células eucarióticas)
 - As escalas de observação estão em [[06_Medidas_Morfologia_Dimensoes#Ramos da morfologia|ramos da morfologia]].
 
 > [!tip] Regra mnemônica
